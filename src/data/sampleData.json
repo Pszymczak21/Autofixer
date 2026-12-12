@@ -1,0 +1,462 @@
+{
+  "car": {
+    "name": "Skoda Octavia III 2.0 TDI",
+    "mileageKm": 148500
+  },
+  "services": [
+    {
+      "id": "oil",
+      "name": "Wymiana oleju i filtra oleju",
+      "icon": "oil",
+      "intervalKm": 15000,
+      "lastDoneKm": 136000,
+      "lastDoneDate": "2025-09-14",
+      "offerPriceRanges": [
+        { "fromPln": 125, "toPln": 150, "count": 4 },
+        { "fromPln": 150, "toPln": 175, "count": 7 },
+        { "fromPln": 175, "toPln": 200, "count": 5 },
+        { "fromPln": 200, "toPln": 225, "count": 4 },
+        { "fromPln": 225, "toPln": 250, "count": 1 },
+        { "fromPln": 250, "toPln": 275, "count": 3 },
+        { "fromPln": 275, "toPln": 300, "count": 1 }
+      ]
+    },
+    {
+      "id": "air-filter",
+      "name": "Filtr powietrza",
+      "icon": "air-filter",
+      "intervalKm": 30000,
+      "lastDoneKm": 121000,
+      "lastDoneDate": "2024-06-02",
+      "offerPriceRanges": [
+        { "fromPln": 40, "toPln": 50, "count": 2 },
+        { "fromPln": 50, "toPln": 60, "count": 12 },
+        { "fromPln": 60, "toPln": 70, "count": 12 },
+        { "fromPln": 70, "toPln": 80, "count": 9 },
+        { "fromPln": 80, "toPln": 90, "count": 2 }
+      ]
+    },
+    {
+      "id": "cabin-filter",
+      "name": "Filtr kabinowy",
+      "icon": "fan",
+      "intervalKm": 15000,
+      "lastDoneKm": 141000,
+      "lastDoneDate": "2025-12-03",
+      "offerPriceRanges": [
+        { "fromPln": 30, "toPln": 40, "count": 3 },
+        { "fromPln": 40, "toPln": 50, "count": 13 },
+        { "fromPln": 50, "toPln": 60, "count": 5 },
+        { "fromPln": 60, "toPln": 70, "count": 3 },
+        { "fromPln": 70, "toPln": 80, "count": 2 }
+      ]
+    },
+    {
+      "id": "brake-fluid",
+      "name": "Płyn hamulcowy",
+      "icon": "car-brake-fluid-level",
+      "intervalKm": 40000,
+      "lastDoneKm": 106000,
+      "lastDoneDate": "2023-04-20",
+      "offerPriceRanges": [
+        { "fromPln": 30, "toPln": 40, "count": 7 },
+        { "fromPln": 40, "toPln": 50, "count": 14 },
+        { "fromPln": 50, "toPln": 60, "count": 9 },
+        { "fromPln": 60, "toPln": 70, "count": 4 }
+      ]
+    },
+    {
+      "id": "timing-belt",
+      "name": "Rozrząd z pompą wody",
+      "icon": "engine-outline",
+      "intervalKm": 120000,
+      "lastDoneKm": 90000,
+      "lastDoneDate": "2021-10-11",
+      "offerPriceRanges": [
+        { "fromPln": 400, "toPln": 500, "count": 1 },
+        { "fromPln": 500, "toPln": 600, "count": 3 },
+        { "fromPln": 600, "toPln": 700, "count": 8 },
+        { "fromPln": 700, "toPln": 800, "count": 7 },
+        { "fromPln": 800, "toPln": 900, "count": 2 },
+        { "fromPln": 900, "toPln": 1000, "count": 1 }
+      ]
+    }
+  ],
+  "partCategories": [
+    {
+      "id": "brakes",
+      "name": "Hamulce",
+      "icon": "car-brake-abs",
+      "parts": [
+        {
+          "id": "brake-pads-front",
+          "name": "Klocki hamulcowe przednie",
+          "description": "Komplet na oś przednią",
+          "offerPriceRanges": [
+            { "fromPln": 80, "toPln": 100, "count": 1 },
+            { "fromPln": 100, "toPln": 120, "count": 6 },
+            { "fromPln": 120, "toPln": 140, "count": 7 },
+            { "fromPln": 140, "toPln": 160, "count": 4 },
+            { "fromPln": 160, "toPln": 180, "count": 7 },
+            { "fromPln": 180, "toPln": 200, "count": 2 },
+            { "fromPln": 200, "toPln": 220, "count": 2 }
+          ]
+        },
+        {
+          "id": "brake-discs-front",
+          "name": "Tarcze hamulcowe przednie",
+          "description": "Wentylowane, 2 szt.",
+          "offerPriceRanges": [
+            { "fromPln": 150, "toPln": 200, "count": 1 },
+            { "fromPln": 200, "toPln": 250, "count": 6 },
+            { "fromPln": 250, "toPln": 300, "count": 14 },
+            { "fromPln": 300, "toPln": 350, "count": 8 },
+            { "fromPln": 350, "toPln": 400, "count": 5 },
+            { "fromPln": 400, "toPln": 450, "count": 0 },
+            { "fromPln": 450, "toPln": 500, "count": 1 }
+          ]
+        },
+        {
+          "id": "brake-pads-rear",
+          "name": "Klocki hamulcowe tylne",
+          "description": "Komplet na oś tylną",
+          "offerPriceRanges": [
+            { "fromPln": 80, "toPln": 100, "count": 10 },
+            { "fromPln": 100, "toPln": 120, "count": 8 },
+            { "fromPln": 120, "toPln": 140, "count": 4 },
+            { "fromPln": 140, "toPln": 160, "count": 12 },
+            { "fromPln": 160, "toPln": 180, "count": 2 },
+            { "fromPln": 180, "toPln": 200, "count": 2 }
+          ]
+        },
+        {
+          "id": "brake-discs-rear",
+          "name": "Tarcze hamulcowe tylne",
+          "description": "Pełne, 2 szt.",
+          "offerPriceRanges": [
+            { "fromPln": 150, "toPln": 175, "count": 7 },
+            { "fromPln": 175, "toPln": 200, "count": 6 },
+            { "fromPln": 200, "toPln": 225, "count": 7 },
+            { "fromPln": 225, "toPln": 250, "count": 5 },
+            { "fromPln": 250, "toPln": 275, "count": 5 },
+            { "fromPln": 275, "toPln": 300, "count": 1 },
+            { "fromPln": 300, "toPln": 325, "count": 1 }
+          ]
+        },
+        {
+          "id": "brake-hoses",
+          "name": "Przewody hamulcowe",
+          "description": "Elastyczne, przód/tył",
+          "offerPriceRanges": [
+            { "fromPln": 40, "toPln": 50, "count": 1 },
+            { "fromPln": 50, "toPln": 60, "count": 5 },
+            { "fromPln": 60, "toPln": 70, "count": 9 },
+            { "fromPln": 70, "toPln": 80, "count": 9 },
+            { "fromPln": 80, "toPln": 90, "count": 5 },
+            { "fromPln": 90, "toPln": 100, "count": 2 },
+            { "fromPln": 100, "toPln": 110, "count": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "suspension",
+      "name": "Zawieszenie",
+      "icon": "car-cog",
+      "parts": [
+        {
+          "id": "shock-absorbers",
+          "name": "Amortyzatory",
+          "description": "Gazowe, oś przednia",
+          "offerPriceRanges": [
+            { "fromPln": 300, "toPln": 350, "count": 3 },
+            { "fromPln": 350, "toPln": 400, "count": 3 },
+            { "fromPln": 400, "toPln": 450, "count": 6 },
+            { "fromPln": 450, "toPln": 500, "count": 3 },
+            { "fromPln": 500, "toPln": 550, "count": 1 },
+            { "fromPln": 550, "toPln": 600, "count": 4 }
+          ]
+        },
+        {
+          "id": "control-arm",
+          "name": "Wahacz",
+          "description": "Dolny, przedni",
+          "offerPriceRanges": [
+            { "fromPln": 150, "toPln": 200, "count": 1 },
+            { "fromPln": 200, "toPln": 250, "count": 11 },
+            { "fromPln": 250, "toPln": 300, "count": 11 },
+            { "fromPln": 300, "toPln": 350, "count": 3 },
+            { "fromPln": 350, "toPln": 400, "count": 3 }
+          ]
+        },
+        {
+          "id": "stabilizer-link",
+          "name": "Łącznik stabilizatora",
+          "description": "Lewy / prawy",
+          "offerPriceRanges": [
+            { "fromPln": 40, "toPln": 50, "count": 4 },
+            { "fromPln": 50, "toPln": 60, "count": 10 },
+            { "fromPln": 60, "toPln": 70, "count": 9 },
+            { "fromPln": 70, "toPln": 80, "count": 4 },
+            { "fromPln": 80, "toPln": 90, "count": 2 }
+          ]
+        },
+        {
+          "id": "tie-rod-end",
+          "name": "Końcówka drążka kierowniczego",
+          "description": "Z nakrętką",
+          "offerPriceRanges": [
+            { "fromPln": 40, "toPln": 60, "count": 2 },
+            { "fromPln": 60, "toPln": 80, "count": 10 },
+            { "fromPln": 80, "toPln": 100, "count": 9 },
+            { "fromPln": 100, "toPln": 120, "count": 4 },
+            { "fromPln": 120, "toPln": 140, "count": 2 }
+          ]
+        },
+        {
+          "id": "coil-spring",
+          "name": "Sprężyna zawieszenia",
+          "description": "Przednia",
+          "offerPriceRanges": [
+            { "fromPln": 100, "toPln": 125, "count": 2 },
+            { "fromPln": 125, "toPln": 150, "count": 2 },
+            { "fromPln": 150, "toPln": 175, "count": 10 },
+            { "fromPln": 175, "toPln": 200, "count": 9 },
+            { "fromPln": 200, "toPln": 225, "count": 6 },
+            { "fromPln": 225, "toPln": 250, "count": 7 },
+            { "fromPln": 250, "toPln": 275, "count": 3 }
+          ]
+        },
+        {
+          "id": "strut-mount",
+          "name": "Poduszka amortyzatora",
+          "description": "Z łożyskiem",
+          "offerPriceRanges": [
+            { "fromPln": 80, "toPln": 100, "count": 3 },
+            { "fromPln": 100, "toPln": 120, "count": 5 },
+            { "fromPln": 120, "toPln": 140, "count": 10 },
+            { "fromPln": 140, "toPln": 160, "count": 3 },
+            { "fromPln": 160, "toPln": 180, "count": 6 },
+            { "fromPln": 180, "toPln": 200, "count": 5 },
+            { "fromPln": 200, "toPln": 220, "count": 1 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Silnik",
+      "icon": "engine",
+      "parts": [
+        {
+          "id": "glow-plugs",
+          "name": "Świece żarowe",
+          "description": "Komplet 4 szt.",
+          "offerPriceRanges": [
+            { "fromPln": 100, "toPln": 125, "count": 2 },
+            { "fromPln": 125, "toPln": 150, "count": 6 },
+            { "fromPln": 150, "toPln": 175, "count": 12 },
+            { "fromPln": 175, "toPln": 200, "count": 4 },
+            { "fromPln": 200, "toPln": 225, "count": 4 },
+            { "fromPln": 225, "toPln": 250, "count": 0 },
+            { "fromPln": 250, "toPln": 275, "count": 1 }
+          ]
+        },
+        {
+          "id": "fuel-filter",
+          "name": "Filtr paliwa",
+          "description": "Do silników diesla",
+          "offerPriceRanges": [
+            { "fromPln": 60, "toPln": 80, "count": 6 },
+            { "fromPln": 80, "toPln": 100, "count": 15 },
+            { "fromPln": 100, "toPln": 120, "count": 6 },
+            { "fromPln": 120, "toPln": 140, "count": 4 }
+          ]
+        },
+        {
+          "id": "v-belt",
+          "name": "Pasek wielorowkowy",
+          "description": "Z napinaczem",
+          "offerPriceRanges": [
+            { "fromPln": 100, "toPln": 125, "count": 9 },
+            { "fromPln": 125, "toPln": 150, "count": 19 },
+            { "fromPln": 150, "toPln": 175, "count": 6 },
+            { "fromPln": 175, "toPln": 200, "count": 1 },
+            { "fromPln": 200, "toPln": 225, "count": 1 },
+            { "fromPln": 225, "toPln": 250, "count": 1 }
+          ]
+        },
+        {
+          "id": "engine-mount",
+          "name": "Poduszka silnika",
+          "description": "Prawa",
+          "offerPriceRanges": [
+            { "fromPln": 150, "toPln": 200, "count": 4 },
+            { "fromPln": 200, "toPln": 250, "count": 6 },
+            { "fromPln": 250, "toPln": 300, "count": 8 },
+            { "fromPln": 300, "toPln": 350, "count": 3 },
+            { "fromPln": 350, "toPln": 400, "count": 2 }
+          ]
+        },
+        {
+          "id": "egr-valve",
+          "name": "Zawór EGR",
+          "description": "Elektryczny",
+          "offerPriceRanges": [
+            { "fromPln": 300, "toPln": 400, "count": 2 },
+            { "fromPln": 400, "toPln": 500, "count": 0 },
+            { "fromPln": 500, "toPln": 600, "count": 2 },
+            { "fromPln": 600, "toPln": 700, "count": 3 },
+            { "fromPln": 700, "toPln": 800, "count": 5 },
+            { "fromPln": 800, "toPln": 900, "count": 4 },
+            { "fromPln": 900, "toPln": 1000, "count": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cooling",
+      "name": "Chłodzenie",
+      "icon": "coolant-temperature",
+      "parts": [
+        {
+          "id": "radiator",
+          "name": "Chłodnica silnika",
+          "description": "Aluminiowa",
+          "offerPriceRanges": [
+            { "fromPln": 250, "toPln": 300, "count": 1 },
+            { "fromPln": 300, "toPln": 350, "count": 3 },
+            { "fromPln": 350, "toPln": 400, "count": 10 },
+            { "fromPln": 400, "toPln": 450, "count": 2 },
+            { "fromPln": 450, "toPln": 500, "count": 0 },
+            { "fromPln": 500, "toPln": 550, "count": 2 },
+            { "fromPln": 550, "toPln": 600, "count": 1 }
+          ]
+        },
+        {
+          "id": "thermostat",
+          "name": "Termostat",
+          "description": "Z obudową",
+          "offerPriceRanges": [
+            { "fromPln": 100, "toPln": 120, "count": 4 },
+            { "fromPln": 120, "toPln": 140, "count": 7 },
+            { "fromPln": 140, "toPln": 160, "count": 5 },
+            { "fromPln": 160, "toPln": 180, "count": 8 },
+            { "fromPln": 180, "toPln": 200, "count": 3 },
+            { "fromPln": 200, "toPln": 220, "count": 2 },
+            { "fromPln": 220, "toPln": 240, "count": 1 }
+          ]
+        },
+        {
+          "id": "coolant",
+          "name": "Płyn chłodniczy",
+          "description": "G13, 5 l",
+          "offerPriceRanges": [
+            { "fromPln": 60, "toPln": 80, "count": 17 },
+            { "fromPln": 80, "toPln": 100, "count": 13 },
+            { "fromPln": 100, "toPln": 120, "count": 5 },
+            { "fromPln": 120, "toPln": 140, "count": 2 }
+          ]
+        },
+        {
+          "id": "coolant-hose",
+          "name": "Przewód chłodnicy",
+          "description": "Górny",
+          "offerPriceRanges": [
+            { "fromPln": 40, "toPln": 60, "count": 3 },
+            { "fromPln": 60, "toPln": 80, "count": 19 },
+            { "fromPln": 80, "toPln": 100, "count": 8 },
+            { "fromPln": 100, "toPln": 120, "count": 2 }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "electrics",
+      "name": "Elektryka",
+      "icon": "car-battery",
+      "parts": [
+        {
+          "id": "battery",
+          "name": "Akumulator",
+          "description": "72 Ah, 680 A",
+          "offerPriceRanges": [
+            { "fromPln": 200, "toPln": 300, "count": 1 },
+            { "fromPln": 300, "toPln": 400, "count": 6 },
+            { "fromPln": 400, "toPln": 500, "count": 7 },
+            { "fromPln": 500, "toPln": 600, "count": 9 },
+            { "fromPln": 600, "toPln": 700, "count": 3 }
+          ]
+        },
+        {
+          "id": "alternator",
+          "name": "Alternator",
+          "description": "140 A",
+          "offerPriceRanges": [
+            { "fromPln": 600, "toPln": 800, "count": 6 },
+            { "fromPln": 800, "toPln": 1000, "count": 15 },
+            { "fromPln": 1000, "toPln": 1200, "count": 11 },
+            { "fromPln": 1200, "toPln": 1400, "count": 3 }
+          ]
+        },
+        {
+          "id": "starter",
+          "name": "Rozrusznik",
+          "description": "2,0 kW",
+          "offerPriceRanges": [
+            { "fromPln": 400, "toPln": 500, "count": 3 },
+            { "fromPln": 500, "toPln": 600, "count": 5 },
+            { "fromPln": 600, "toPln": 700, "count": 7 },
+            { "fromPln": 700, "toPln": 800, "count": 5 },
+            { "fromPln": 800, "toPln": 900, "count": 2 },
+            { "fromPln": 900, "toPln": 1000, "count": 2 },
+            { "fromPln": 1000, "toPln": 1100, "count": 2 }
+          ]
+        },
+        {
+          "id": "headlight-bulb",
+          "name": "Żarówka reflektora",
+          "description": "H7, 12 V",
+          "offerPriceRanges": [
+            { "fromPln": 20, "toPln": 30, "count": 2 },
+            { "fromPln": 30, "toPln": 40, "count": 7 },
+            { "fromPln": 40, "toPln": 50, "count": 4 },
+            { "fromPln": 50, "toPln": 60, "count": 5 },
+            { "fromPln": 60, "toPln": 70, "count": 1 }
+          ]
+        },
+        {
+          "id": "wiper-blades",
+          "name": "Wycieraczki",
+          "description": "Komplet przód",
+          "offerPriceRanges": [
+            { "fromPln": 60, "toPln": 70, "count": 2 },
+            { "fromPln": 70, "toPln": 80, "count": 4 },
+            { "fromPln": 80, "toPln": 90, "count": 3 },
+            { "fromPln": 90, "toPln": 100, "count": 5 },
+            { "fromPln": 100, "toPln": 110, "count": 3 },
+            { "fromPln": 110, "toPln": 120, "count": 1 },
+            { "fromPln": 120, "toPln": 130, "count": 1 }
+          ]
+        }
+      ]
+    }
+  ],
+  "mechanicTips": [
+    "Sprawdzaj poziom oleju co 1000 km lub przed dłuższą trasą – najlepiej na zimnym silniku i równym podłożu.",
+    "Piszczenie przy hamowaniu często oznacza zużyte klocki. Nie czekaj, aż metal zacznie trzeć o tarczę.",
+    "Klocki i tarcze wymieniaj zawsze parami na jednej osi, żeby auto nie ściągało przy hamowaniu.",
+    "Płyn hamulcowy chłonie wilgoć. Nawet przy małym przebiegu wymieniaj go co 2 lata.",
+    "Stukanie na nierównościach to zwykle łączniki stabilizatora – tania część, szybka wymiana.",
+    "Zapchany filtr kabinowy to słabszy nawiew i parujące szyby. Zmieniaj go przed sezonem jesiennym.",
+    "Po wymianie rozrządu zapisz przebieg w książce serwisowej – to cenna informacja przy sprzedaży auta.",
+    "Akumulator ma się najgorzej zimą. Jeśli rozrusznik kręci ospale, zmierz napięcie, zanim zostaniesz na parkingu.",
+    "Ciśnienie w oponach sprawdzaj na zimnych kołach. Za niskie zwiększa spalanie i zużycie bieżnika.",
+    "Wycieraczki, które smużą, wymieniaj od razu – gorsza widoczność w deszczu to realne ryzyko.",
+    "Wymieniając olej, zawsze zmieniaj też filtr oleju. Oszczędność kilkudziesięciu złotych nie jest tego warta.",
+    "Płyn chłodniczy dolewaj tylko tego samego typu. Mieszanie różnych płynów może powodować osady.",
+    "Zużyte amortyzatory wydłużają drogę hamowania. Sprawdź je, jeśli auto buja się po przejechaniu progu.",
+    "Filtr paliwa w dieslu warto wymieniać częściej niż zaleca producent, zwłaszcza przy tankowaniu na różnych stacjach.",
+    "Kupując części, porównuj nie tylko cenę, ale też producenta i gwarancję – najtańsza oferta rzadko jest najlepsza."
+  ]
+}

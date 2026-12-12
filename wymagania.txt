@@ -1,0 +1,15 @@
+1. Aplikacja
+- React Native z Expo, TypeScript.
+- Uruchamia się w emulatorze iOS albo Android (npx expo start).
+- Bez backendu i logowania. Dane trzymasz lokalnie (np. plik JSON z danymi przykładowymi).
+
+2. Ekran główny
+- Twoja wizja: co kierowca widzi po otwarciu aplikacji.
+- Trochę logiki, nie tylko statyczny obrazek, np. stan ekranu zależny od danych, karty albo lista generowane z danych, prosta interakcja, która coś zmienia na ekranie.
+
+3. Przycisk i drawer
+- Po kliknięciu przycisku wysuwa się drawer (panel od dołu albo z boku).
+- W drawerze: losowy tekst (przy każdym otwarciu inny), obraz (dowolny) i element wykresu (np. linia, słupki, wskaźnik).
+- Animacja: płynna, z wyczuciem (np. sprężyste otwieranie, zamykanie gestem, animowane pojawianie się elementów).
+- Haptyka (np. expo-haptics): przy otwarciu, zamknięciu i tam, gdzie dodaje wrażenia.
+Możesz użyć dowolnych bibliotek, np. react-native-reanimated, react-native-gesture-handler, @gorhom/bottom-sheet, expo-haptics, react-native-svg, @shopify/react-native-skia, victory-native.
